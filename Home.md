@@ -1,9 +1,6 @@
 # Welcome to the soundCloud wiki! 
 
 
-## Features: 
-* Songs 
-* Albums
 ## Pseudocode for Redux State Shape 
 
 ```js
