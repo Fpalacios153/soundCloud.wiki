@@ -8,6 +8,7 @@
 * Albums
 ## Pseudocode for Redux State Shape 
 
+```js
 store = {
     session: {},
     songDetail: {
@@ -35,6 +36,7 @@ store = {
         optionalOrderedList: []
     }
 }
+```
 
 
 
