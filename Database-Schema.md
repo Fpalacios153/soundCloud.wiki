@@ -1,0 +1,2 @@
+## SoundCloud Database Schema
+<img width="1004" alt="Screen Shot 2022-07-22 at 1 58 13 PM" src="https://user-images.githubusercontent.com/101391912/180568786-9b72f1ec-91ed-4588-bb88-c26f6b7ff514.png">
