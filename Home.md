@@ -14,10 +14,10 @@ store = {
     songDetail: {
         songId: {
                 songData,
-                user: {userData of author},
+                artist: {userData of artist},
                 album: {
                     albumData,
-                    user: {userData of author}
+                    artist: {userData of artist}
                 }
                 comments: {
                     commentId: {
@@ -31,7 +31,7 @@ store = {
     allAlbums: {
         albumId: {
             albumData,
-            user: {userData of author}
+            artist: {userData of artist}
         },
         optionalOrderedList: []
     }
