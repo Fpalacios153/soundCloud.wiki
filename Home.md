@@ -6,9 +6,36 @@
 ## Features: 
 * Songs 
 * Albums
-* Playlists
-
 ## Pseudocode for Redux State Shape 
+
+store = {
+    session: {},
+    songDetail: {
+        songId: {
+                songData,
+                artist: {userData of artist},
+                album: {
+                    albumData,
+                    artist: {userData of artist}
+                }
+                comments: {
+                    commentId: {
+                            commentData,
+                            artist: {userData of artist}
+                    },
+                    optionalOrderedList: []
+                }
+        }
+    },
+    allAlbums: {
+        albumId: {
+            albumData,
+            artist: {userData of artist}
+        },
+        optionalOrderedList: []
+    }
+}
+
 
 
 
