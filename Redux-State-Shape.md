@@ -4,28 +4,30 @@
 store = {
     session: {},
     songDetail: {
-        songId: {
-                songData,
+        songId: { 
+                  "id": 1,
+                  "userId": 1,
+                  "albumId": 1,
+                  "title": "Yesterday",
+                  "description": "A song about the past.",
+                  "url": "audio url",
+                  "createdAt": "2021-11-19 20:39:36",
+                  "updatedAt": "2021-11-19 20:39:36",
+                  "previewImage": "image url"
+}
+}
                 artist: {userData of artist},
                 album: {
                     albumData,
                     artist: {userData of artist}
                 }
-                comments: {
-                    commentId: {
-                            commentData,
-                            user: {userData of author}
-                    },
-                    optionalOrderedList: []
-                }
+              
         }
     },
     allAlbums: {
         albumId: {
             albumData,
             artist: {userData of artist}
-        },
-        optionalOrderedList: []
-    }
+        }    }
 }
 ```
